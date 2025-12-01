@@ -52,8 +52,10 @@ The dashboard provides:
 - Deploy Power BI dashboard online for wider access  
 
 ## 📧 Contact  
-**Author:** Anand Kumar  
-**Email:** anandkumarchatra969@gmail.com  
+**Author:** Aditya
+**Email:** aditya.narayan@iitg.ac.in
+
  
+
 
 
